@@ -1,7 +1,13 @@
 title: "Pocket Stomp Games"
-description: "Gentle games for kids, with no ads and no data collected"
-author: "Pocket Stomp Games"
+tagline: "Gentle games for kids, with no ads"
+description: "Pocket Stomp Games makes gentle games for kids on iPad and iPhone, with no ads and no data collected."
 email: pocketstompgames@gmail.com
+lang: en
 theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
 header_pages:
   - index.md
+exclude:
+  - README.md

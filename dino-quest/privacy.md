@@ -2,6 +2,7 @@
 layout: page
 title: "Dino Quest: Privacy Policy"
 permalink: /dino-quest/privacy.html
+description: "The privacy policy of Dino Quest: Roar & Friends. The game collects nothing, has no accounts, ads or purchases, and never goes online."
 ---
 
 Last updated: November 26, 2026.

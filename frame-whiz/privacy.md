@@ -2,6 +2,7 @@
 layout: page
 title: "FrameWhiz: Privacy Policy"
 permalink: /frame-whiz/privacy.html
+description: "The privacy policy of FrameWhiz. The app collects nothing. Photos, voice recordings and movies stay on your device."
 ---
 
 Last updated: December 22, 2026.

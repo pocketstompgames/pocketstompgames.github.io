@@ -2,6 +2,7 @@
 layout: page
 title: "Kick It Kids Soccer: Privacy Policy"
 permalink: /kick-it/privacy.html
+description: "The privacy policy of Kick It Kids Soccer. The game collects nothing, has no accounts, ads or purchases, and never goes online."
 ---
 
 Last updated: December 22, 2026.

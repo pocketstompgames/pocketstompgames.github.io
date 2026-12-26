@@ -1,0 +1,24 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": {{ page.app.name | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "operatingSystem": {{ page.app.os | jsonify }},
+  "applicationCategory": "GameApplication",
+  "installUrl": {{ page.app.store | jsonify }},
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": {{ page.app.store | jsonify }},
+    "description": {{ page.app.price_note | jsonify }}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocket Stomp Games",
+    "url": {{ "/" | absolute_url | jsonify }}
+  }
+}
+</script>

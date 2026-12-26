@@ -2,6 +2,7 @@
 layout: page
 title: "Roll and Smash: Privacy Policy"
 permalink: /roll-and-smash/privacy.html
+description: "The privacy policy of Roll and Smash Baseball. The game collects no personal information and has no ads, analytics or tracking."
 ---
 
 *Last updated: October 12, 2026.*
