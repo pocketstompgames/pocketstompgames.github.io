@@ -1,0 +1,7 @@
+title: "Pocket Stomp Games"
+description: "Gentle games for kids, with no ads and no data collected"
+author: "Pocket Stomp Games"
+email: pocketstompgames@gmail.com
+theme: minima
+header_pages:
+  - index.md
